@@ -285,3 +285,91 @@ body {
   text-decoration: underline;
   color: #d4649a;
 }
+
+/* ===== AJUSTE: ESTILO ESCRITORIO RETRO (pegar al final) ===== */
+:root {
+  --ink: #161616;
+  --paper: #fdfdfb;
+  --soft: #5a5a56;
+}
+
+body { background: #dcdcd8; padding: 2.5rem 1.5rem; }
+
+.window {
+  position: relative;
+  max-width: 1000px;
+  border: 1px solid var(--ink);
+  box-shadow: 3px 3px 0 rgba(0,0,0,.25);
+}
+
+/* Ventana fantasma detrás */
+.window::before {
+  content: "";
+  position: absolute;
+  top: -14px; right: -14px; bottom: 14px; left: 14px;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  z-index: -1;
+}
+
+/* Barra de título: blanca, centrada, botones a la derecha */
+.title-bar {
+  position: relative;
+  justify-content: center;
+  background: var(--paper);
+  color: var(--ink);
+  border-bottom: 1px solid var(--ink);
+  padding: .3rem 4rem;
+  font-weight: 400;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+.title-bar-buttons { position: absolute; top: 3px; right: 3px; bottom: 3px; }
+.title-bar-buttons span {
+  display: grid; place-items: center;
+  width: 22px; height: auto; line-height: normal;
+  background: var(--paper); color: var(--ink);
+  border: 1px solid var(--ink);
+}
+.title-bar-buttons span:hover { background: var(--ink); color: var(--paper); }
+
+/* Menú */
+.menu-bar {
+  background: var(--paper);
+  border-bottom: 1px solid var(--ink);
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--soft);
+}
+.menu-bar > span:hover { background: transparent; color: var(--ink); text-decoration: underline; }
+
+/* Título grande */
+.big-title {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 500;
+  font-size: clamp(3.5rem, 9vw, 5.75rem);
+  letter-spacing: -.045em;
+  color: var(--ink);
+}
+
+/* Foto: marco azul fino */
+.about-photo img { border: 1px solid var(--accent); }
+
+/* Encabezados de sección: gris, subrayados, en mayúsculas */
+.info-grid h2, .experience h2, .contact-block h2 {
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+  color: var(--soft);
+  text-decoration: underline;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+/* Barra de estado y botón de idioma */
+.status-bar { background: var(--paper); border-top: 1px solid var(--ink); color: var(--soft); }
+.lang-btn { border: 1px solid var(--ink); background: var(--paper); }
+
+@media (max-width: 700px) {
+  .window::before { display: none; }
+  .title-bar { padding: .3rem 3.2rem; }
+}
