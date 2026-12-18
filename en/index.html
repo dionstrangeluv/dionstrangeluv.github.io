@@ -4,112 +4,130 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dion Strangelove | Portfolio</title>
+  <meta name="description" content="Portfolio of Dion Strangelove: history, information science, librarianship and archival studies.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
-  <div class="window">
+  <div class="window explorer" id="home">
 
     <div class="title-bar">
-      <span class="title-bar-text">NOTEPAD.EXE — about_me.txt</span>
-      <div class="title-bar-buttons">
-        <span>_</span><span>□</span><span>×</span>
-      </div>
+      <span class="title-bar-text">FILE EXPLORER — PROJECTS</span>
+      <div class="title-bar-buttons"><span>▼</span><span>▲</span></div>
     </div>
 
-    <div class="menu-bar">
-      <span>FILE</span>
-      <span>OPTIONS</span>
-      <span>WINDOW</span>
-      <span>HELP</span>
+    <nav class="menu-bar">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
       <div class="lang-switch">
         <a href="../es/" class="lang-btn">ES</a>
       </div>
-    </div>
+    </nav>
 
-    <div class="window-content">
+    <div class="explorer-body">
 
-      <h1 class="big-title">about me</h1>
-
-      <div class="about-grid">
-
-        <div class="about-photo">
-          <img src="https://placehold.co/220x220/f5d5e0/3d3d3d?text=Dion" alt="Dion Strangelove">
+      <!-- NOTEPAD WINDOW (on top) -->
+      <section class="window notepad" id="about">
+        <div class="title-bar">
+          <span class="title-bar-text">NOTEPAD.EXE — about_me.txt</span>
+          <div class="title-bar-buttons"><span>▼</span><span>▲</span></div>
+        </div>
+        <div class="menu-bar">
+          <span>FILE</span><span>OPTIONS</span><span>WINDOW</span><span>HELP</span>
         </div>
 
-        <div class="about-data">
-          <p><strong>NAME:</strong> Dion Strangelove</p>
-          <p><strong>EDUCATION:</strong> Information Science, Librarianship & Archival Studies · History</p>
-          <p><strong>LOCATION:</strong> Bogotá, Colombia</p>
-          <p><strong>OCCUPATION:</strong> History and Information Science student</p>
+        <div class="window-content">
+          <h1 class="big-title">about me</h1>
 
-          <p class="bio">
-            I am a multifaceted woman who is constantly rediscovering herself.
-            I am a social scientist who observes and studies social phenomena
-            through convictions and principles. My work combines historical
-            research with digital tools, knowledge organization, and writing.
+          <div class="about-grid">
+            <div class="about-photo">
+              <!-- When you have a photo: upload foto.jpg to the repo root and use src="../foto.jpg" -->
+              <img src="https://placehold.co/220x220/f5d5e0/3d3d3d?text=Dion" alt="Dion Strangelove">
+            </div>
+
+            <div class="about-data">
+              <p><strong>NAME:</strong> Dion Strangelove</p>
+              <p><strong>EDUCATION:</strong> Information Science, Librarianship &amp; Archival Studies · History</p>
+              <p><strong>LOCATION:</strong> Bogotá, Colombia</p>
+              <p><strong>OCCUPATION:</strong> History and Information Science student</p>
+
+              <p class="bio">
+                I am a multifaceted woman who is constantly rediscovering herself.
+                I am a social scientist who observes and studies social phenomena
+                through convictions and principles. My work combines historical
+                research with digital tools, knowledge organization, and writing.
+              </p>
+            </div>
+          </div>
+
+          <div class="info-grid">
+            <div>
+              <h2>INTERESTS:</h2>
+              <p>interests&gt;</p>
+              <p class="indent">Political and economic history</p>
+              <p class="indent">Right to access information</p>
+              <p class="indent">Journalism and free speech</p>
+              <p class="indent">Democratization of knowledge</p>
+              <p class="indent">Information literacy</p>
+            </div>
+            <div>
+              <h2>TOOLS:</h2>
+              <p>tools&gt;</p>
+              <p class="indent">TiddlyWiki</p>
+              <p class="indent">GitHub Pages</p>
+              <p class="indent">Zotero</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPLORER CONTENT (below the Notepad) -->
+      <div class="explorer-main">
+        <div class="notepad-space"></div>
+
+        <section class="experience" id="projects">
+          <h2>PROJECTS:</h2>
+          <p>
+            <a href="https://historiannerdstuff.tiddlyhost.com" target="_blank" rel="noopener">Historian nerd stuff (TiddlyWiki)</a>
+            <span class="right">Ongoing</span>
           </p>
-        </div>
+          <p>
+            <a href="https://archive.org/details/@marcela_ipial" target="_blank" rel="noopener">Archive.org — digital preservation</a>
+            <span class="right">Ongoing</span>
+          </p>
+          <p>
+            <a href="https://www.zotero.org/marcela_ipv/library" target="_blank" rel="noopener">Zotero — reference library</a>
+            <span class="right">Ongoing</span>
+          </p>
+          <p>
+            <a href="https://vsco.co/aboutlastnightkisses" target="_blank" rel="noopener">VSCO — digital and analog photography</a>
+            <span class="right">Ongoing</span>
+          </p>
+          <p>
+            <a href="https://github.com/dionstrangeluv" target="_blank" rel="noopener">This portfolio (GitHub Pages)</a>
+            <span class="right">2026</span>
+          </p>
+        </section>
       </div>
 
-       <div class="info-grid">
-        <div>
-          <h2>INTERESTS:</h2>
-          <p>interests&gt;</p>
-          <p class="indent">Political and economic history</p>
-          <p class="indent">Right to access information</p>
-          <p class="indent">Journalism and free speech</p>
-          <p class="indent">Democratization of knowledge</p>
-          <p class="indent">Information literacy</p>
-        </div>
-        <div>
-          <h2>TOOLS:</h2>
-          <p>tools&gt;</p>
-          <p class="indent">TiddlyWiki</p>
-          <p class="indent">GitHub Pages</p>
-          <p class="indent">Zotero</p>
-        </div>
-      </div>
-
-  
-      <div class="experience">
-        <h2>PROJECTS:</h2>
-        <p>
-          <a href="https://historiannerdstuff.tiddlyhost.com" target="_blank">Historian nerd stuff (TiddlyWiki)</a>
-          <span class="right">Ongoing</span>
-        </p>
-        <p>
-          <a href="https://archive.org/details/@marcela_ipial" target="_blank">Archive.org — digital preservation</a>
-          <span class="right">Ongoing</span>
-        </p>
-        <p>
-          <a href="https://www.zotero.org/marcela_ipv/library" target="_blank">Zotero — reference library</a>
-          <span class="right">Ongoing</span>
-        </p>
-        <p>
-          <a href="https://vsco.co/aboutlastnightkisses" target="_blank">VSCO — digital and analog photography</a>
-          <span class="right">Ongoing</span>
-        </p>
-        <p>
-          <a href="https://github.com/dionstrangeluv" target="_blank">This portfolio (GitHub Pages)</a>
-          <span class="right">2026</span>
-        </p>
-      </div>
-
-      <div class="contact-block">
-        <h2>CONTACT:</h2>
-        <p><strong>Email:</strong> god.is.a.woman@hotmail.com</p>
-        <p><strong>GitHub:</strong> github.com/dionstrangeluv</p>
-        <p><strong>TiddlyWiki:</strong> historiannerdstuff.tiddlyhost.com</p>
-      </div>
+      <!-- CONTACT COLUMN (right) -->
+      <aside class="contact-block" id="contact">
+        <h2>CONTACT INFO</h2>
+        <p><strong>Email:</strong><br><a href="mailto:god.is.a.woman@hotmail.com">god.is.a.woman@hotmail.com</a></p>
+        <p><strong>GitHub:</strong><br><a href="https://github.com/dionstrangeluv" target="_blank" rel="noopener">github.com/dionstrangeluv</a></p>
+        <p><strong>TiddlyWiki:</strong><br><a href="https://historiannerdstuff.tiddlyhost.com" target="_blank" rel="noopener">historiannerdstuff.tiddlyhost.com</a></p>
+      </aside>
 
     </div>
 
     <div class="status-bar">
-      C:\portfolio\en\about_me.txt
+      <span class="path">C:\portfolio\en\about_me.txt</span>
+      <span>1 of 1</span>
     </div>
 
   </div>
